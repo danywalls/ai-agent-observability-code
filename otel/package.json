@@ -21,7 +21,7 @@
     "@google/genai": "^3.6.1",
     "@opentelemetry/api": "^1.10.0",
     "@opentelemetry/exporter-trace-otlp-http": "^0.301.2",
-    "@opentelemetry/sdk-node": "^0.301.2",
+    "@opentelemetry/sdk-node": "^0.302.0",
     "@progress/observability": "^3.2.1"
   },
   "devDependencies": {
